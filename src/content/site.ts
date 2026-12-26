@@ -47,9 +47,9 @@ export const siteContent = defineSiteContent({
           type: 'text',
           id: 'brand.wordmark',
           label: 'Name',
-          help: 'Shown beside the mist mark in the header and very large in the footer. One short word reads best.',
+          help: 'Shown beside the mist mark in the header and very large in the footer. Up to 40 characters, so your full name fits.',
           default: 'Overcast',
-          maxLength: 20,
+          maxLength: 40,
           required: true,
         },
         {
